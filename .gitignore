@@ -1,0 +1,10 @@
+# PlatformIO build output and downloaded dependencies
+**/.pio/
+
+# Editor-specific state and machine-local configuration
+**/.vscode/
+**/ipch/
+
+# Common operating-system files
+.DS_Store
+Thumbs.db
